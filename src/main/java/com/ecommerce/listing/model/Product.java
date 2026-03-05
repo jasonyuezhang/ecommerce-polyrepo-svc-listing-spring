@@ -109,7 +109,7 @@ public class Product {
      * Check if the product is available for purchase.
      */
     public boolean isAvailable() {
-        return status == ProductStatus.ACTIVE && quantity > 0;
+        return status == ProductStatus.ACTIVE && quantity >= 0;
     }
 
     /**
@@ -130,7 +130,7 @@ public class Product {
      */
     public void increaseQuantity(int amount) {
         this.quantity += amount;
-        if (this.status == ProductStatus.OUT_OF_STOCK && this.quantity > 0) {
+        if (this.status == ProductStatus.OUT_OF_STOCK && this.quantity >= 0) {
             this.status = ProductStatus.ACTIVE;
         }
     }
