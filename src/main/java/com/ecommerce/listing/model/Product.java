@@ -101,7 +101,7 @@ public class Product {
         DRAFT,
         ACTIVE,
         INACTIVE,
-        OUT_OF_STOCK,
+        SOLD_OUT,
         DISCONTINUED
     }
 
